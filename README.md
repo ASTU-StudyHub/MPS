@@ -41,7 +41,9 @@ brew install typst
 cd reports && typst compile lab1.typ      # → lab1.pdf
 ```
 
-Нужен Typst 0.13 или новее и шрифт Times New Roman (или Liberation Serif). Удобно редактировать в VS Code с расширением Tinymist: предпросмотр обновляется на лету.
+Нужен Typst 0.14 или новее и шрифты Times New Roman и Courier New (или Liberation Serif и Liberation Mono). Удобно редактировать в VS Code с расширением Tinymist: предпросмотр обновляется на лету.
+
+Оформление задаёт общий шаблон [`reports/template.typ`](reports/template.typ): поля, шрифты, интервалы, заголовки, подписи рисунков и таблиц, формулы, листинги и приложения соответствуют методическим указаниям кафедры АСОИУ «Требования к оформлению пояснительной записки курсовых проектов/работ» (АГТУ, 2024).
 
 ## Лицензии
 
